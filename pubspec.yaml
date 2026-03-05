@@ -1,0 +1,30 @@
+name: admin_page
+description: "Giao diện quản trị cho dịch vụ cho thuê người yêu"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Đảm bảo khớp với phiên bản Flutter bạn đã tải
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Thư viện quan trọng nhất để gọi API từ Backend Python
+  http: ^1.1.0 
+
+  # Thư viện hỗ trợ quản lý trạng thái hoặc định dạng tiền tệ (tùy chọn thêm)
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Nếu sau này bạn muốn thêm logo Admin, hãy bỏ comment phần này
+  # assets:
+  #   - assets/images/logo.png
